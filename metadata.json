@@ -1,0 +1,6 @@
+{
+  "name": "SeatSync",
+  "description": "Community-based car seat-sharing platform connecting private car owners with passengers along shared routes to split eligible travel expenses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
